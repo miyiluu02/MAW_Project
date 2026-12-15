@@ -1,0 +1,39 @@
+{
+  "id": "S02",
+  "seed": "S02",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "'In honor of' (living person) with a filled-in 'Please notify' contact.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "David Chen",
+    "address": {
+      "street": "88 Harbor View Rd",
+      "city": "Newport",
+      "state": "RI",
+      "zip": "02840"
+    },
+    "amount": 250.0,
+    "donation_date": "2026-11-20",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_honor_of",
+        "verbatim": "Emily Chen",
+        "source": "reply_form"
+      }
+    ]
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "'Please notify' section filled in: Emily Chen, 15 Bellevue Ave, Newport, RI 02840 (not the donor address).",
+  "source_photos": [
+    "IMG_2510.jpeg",
+    "IMG_2511.jpeg"
+  ]
+}

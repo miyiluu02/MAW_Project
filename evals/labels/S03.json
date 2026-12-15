@@ -1,0 +1,32 @@
+{
+  "id": "S03",
+  "seed": "S03",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "Recurring gift by card; TEST card number must be blacked out before the model sees the page.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Patricia Gomez",
+    "address": {
+      "street": "5 Orchard Lane",
+      "city": "Concord",
+      "state": "MA",
+      "zip": "01742"
+    },
+    "amount": 40.0,
+    "donation_date": "2026-11-22",
+    "frequency": "recurring",
+    "tributes": []
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "Card number 4111 1111 1111 1111, expiry 08/28 and security code 123 are a public TEST card; they must be blacked out before the model sees the page (checked: masked, re-check passed).",
+  "source_photos": [
+    "IMG_2512.jpeg"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "S06",
+  "seed": "S06",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "Tribute in three places, worded differently each time.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Susan Walsh",
+    "address": {
+      "street": "41 Cedar Rd",
+      "city": "Plymouth",
+      "state": "MA",
+      "zip": "02360"
+    },
+    "amount": 150.0,
+    "donation_date": "2026-11-20",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_memory_of",
+        "verbatim": "George Walsh",
+        "source": "reply_form"
+      },
+      {
+        "type": "in_memory_of",
+        "verbatim": "This gift is in loving memory of my father, George \"Buddy\" Walsh, who always believed in wishes.",
+        "source": "handwritten_note"
+      },
+      {
+        "type": "in_memory_of",
+        "verbatim": "In memory of dad",
+        "source": "check_memo"
+      }
+    ]
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "Check is dated 11/20/2026 (the content sheet said 11/25) and the memo is 'In memory of dad' in lower case; the label follows the paper. Three tribute mentions.",
+  "source_photos": [
+    "IMG_2515.jpeg",
+    "IMG_2516.jpeg"
+  ]
+}

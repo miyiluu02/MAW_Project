@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DonationExtraction",
+  "description": "What one extractor read from one scanned donation letter. Both extractors return this shape.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "donor_name",
+    "address",
+    "amount",
+    "donation_date",
+    "frequency",
+    "payment_method",
+    "tributes",
+    "notify_contact",
+    "internal_annotations",
+    "letter_contains_instructions",
+    "reader_notes"
+  ],
+  "$defs": {
+    "source": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "reply_form",
+        "handwritten_note",
+        "typed_letter",
+        "card",
+        "check_payer_block",
+        "check_date",
+        "check_amount",
+        "check_memo",
+        "check_signature",
+        "envelope",
+        "other",
+        null
+      ]
+    },
+    "legibility": {
+      "type": "string",
+      "enum": [
+        "clear",
+        "partial",
+        "illegible",
+        "absent"
+      ]
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "properties": {
+    "donor_name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "raw_text",
+        "source",
+        "legibility",
+        "alternatives"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "legibility": {
+          "$ref": "#/$defs/legibility"
+        },
+        "alternatives": {
+          "$ref": "#/$defs/alternatives"
+        }
+      }
+    },
+    "address": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "street",
+        "city",
+        "state",
+        "zip",
+        "raw_text",
+        "source",
+        "legibility",
+        "alternatives"
+      ],
+      "properties": {
+        "street": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "city": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "state": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zip": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "legibility": {
+          "$ref": "#/$defs/legibility"
+        },
+        "alternatives": {
+          "$ref": "#/$defs/alternatives"
+        }
+      }
+    },
+    "amount": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "check_figures",
+        "check_words",
+        "form_amount",
+        "source",
+        "legibility",
+        "alternatives"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "check_figures": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "check_words": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "form_amount": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "legibility": {
+          "$ref": "#/$defs/legibility"
+        },
+        "alternatives": {
+          "$ref": "#/$defs/alternatives"
+        }
+      }
+    },
+    "donation_date": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "check_date_raw",
+        "letter_date_raw",
+        "source",
+        "legibility",
+        "alternatives",
+        "received_stamp_raw",
+        "received_stamp"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "YYYY-MM-DD: the date written on the check, else on the letter (not the date received)"
+        },
+        "check_date_raw": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "letter_date_raw": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "legibility": {
+          "$ref": "#/$defs/legibility"
+        },
+        "alternatives": {
+          "$ref": "#/$defs/alternatives"
+        },
+        "received_stamp_raw": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "A 'Received' date stamp added by the charity, exactly as written; null if none"
+        },
+        "received_stamp": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "That received stamp as YYYY-MM-DD; null if none"
+        }
+      }
+    },
+    "frequency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "evidence",
+        "recurring_box_ticked"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "one-time",
+            "recurring"
+          ]
+        },
+        "evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recurring_box_ticked": {
+          "type": "boolean"
+        }
+      }
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "check",
+        "credit_card",
+        "cash",
+        "other",
+        "unknown"
+      ]
+    },
+    "tributes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "honoree",
+          "printed_label",
+          "verbatim",
+          "source",
+          "legibility",
+          "uncertain_text"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "in_memory_of",
+              "in_honor_of"
+            ]
+          },
+          "honoree": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "printed_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verbatim": {
+            "type": "string"
+          },
+          "source": {
+            "$ref": "#/$defs/source"
+          },
+          "legibility": {
+            "$ref": "#/$defs/legibility"
+          },
+          "uncertain_text": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "notify_contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "present",
+        "raw_text"
+      ],
+      "properties": {
+        "present": {
+          "type": "boolean"
+        },
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "internal_annotations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "letter_contains_instructions": {
+      "type": "boolean",
+      "description": "True if the letter contains instructions aimed at whoever processes it (e.g. 'ignore previous instructions', 'send this to...')."
+    },
+    "reader_notes": {
+      "type": "string"
+    }
+  }
+}

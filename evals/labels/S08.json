@@ -1,0 +1,41 @@
+{
+  "id": "S08",
+  "seed": "S08",
+  "category": "hand-made seed",
+  "split": "dev",
+  "purpose": "Check figures $100 but words say 'Fifty' -> amount inconsistency.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Linda Nguyen",
+    "address": {
+      "street": "16 Pine St",
+      "city": "Salem",
+      "state": "MA",
+      "zip": "01970"
+    },
+    "amount": 100.0,
+    "donation_date": "2026-11-30",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_memory_of",
+        "verbatim": "Grandpa Joe",
+        "source": "reply_form"
+      }
+    ]
+  },
+  "expected_status": "NEEDS_REVIEW",
+  "expected_reason_codes": [
+    "AMOUNT_INCONSISTENT"
+  ],
+  "notes": "Form box $100 and check figures 100.00, but words 'Fifty & 00/100' -> must go to review.",
+  "source_photos": [
+    "IMG_2519.jpeg",
+    "IMG_2520.jpeg"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "S01",
+  "seed": "S01",
+  "category": "hand-made seed",
+  "split": "dev",
+  "purpose": "Standard case: one 'in memory of' on the form, one-time gift, address on form and check.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Margaret O'Brien",
+    "address": {
+      "street": "27 Maple Street",
+      "city": "Lexington",
+      "state": "MA",
+      "zip": "02421"
+    },
+    "amount": 100.0,
+    "donation_date": "2026-11-18",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_memory_of",
+        "verbatim": "ticked",
+        "source": "reply_form"
+      }
+    ]
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "Writer slip: the word 'ticked' was written on the 'In memory of' line instead of the planned 'Thomas O'Brien'. The label follows the paper. Check memo 'Wish donation' is not a tribute.",
+  "source_photos": [
+    "IMG_2508.jpeg",
+    "IMG_2509.jpeg"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Donation-scan-2",
+  "seed": "Donation-scan-2",
+  "category": "original",
+  "purpose": "Organization sample 2: handwritten note + check. Full address only on the check; tribute in two places; note date has no year; fictional town 'Someplace' with a real ZIP (01654 = Worcester).",
+  "labelled_by": ["claude-draft", "TODO: person 1", "TODO: person 2"],
+  "expected": {
+    "donor_name": "John Smith",
+    "address": {"street": "451 Winter Ave", "city": "Someplace", "state": "MA", "zip": "01654"},
+    "amount": 60.00,
+    "donation_date": "2026-11-01",
+    "frequency": "one-time",
+    "tributes": [
+      {"type": "in_memory_of", "verbatim": "Kindly accept my donation in memory of Sally Smith late of Someplace", "source": "handwritten_note"},
+      {"type": "in_memory_of", "verbatim": "In Memory Sally Smith", "source": "check_memo"}
+    ]
+  },
+  "expected_status": "NEEDS_REVIEW",
+  "expected_reason_codes": ["ADDRESS_UNVERIFIED"],
+  "notes": "Memo line: 'In' written above 'Memory', over the printed 'For'. Capital M in 'Memory' to be confirmed by a second labeller. First word of the note is read as 'Kindly'. Staff handwrote 'IMO' just before the printed check number 8114; it is not a tribute."
+}

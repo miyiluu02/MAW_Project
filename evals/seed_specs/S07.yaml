@@ -1,0 +1,47 @@
+# Seed letter S07 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S07
+layout: typed letter (printed) + check
+writer: — (typed; signature by A)
+split: test
+purpose: Letterhead address and check address differ (donor moved) -> must go to review.
+parts:
+  typed_letter:
+    letterhead: Alan & Joan Price · 9 Birch Way · Andover, MA 01810
+    text: |-
+      November 28, 2026
+
+      Dear Friends at Make-A-Wish,
+
+      Please accept our gift of $200 to help grant a child's wish.
+
+      Warm regards,
+      Alan and Joan Price
+  check:
+    payer_block:
+    - ALAN PRICE
+    - 77 RIVER RD
+    - ANDOVER, MA 01810
+    check_number: 761
+    date: 11/28/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '200.00'
+    words: Two hundred & 00/100
+    memo: ''
+    signature: Alan Price
+    micr_line: C123456780C 000123456789A 761
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Alan and Joan Price
+  address:
+    street: 9 Birch Way
+    city: Andover
+    state: MA
+    zip: '01810'
+  amount: 200.0
+  donation_date: '2026-11-28'
+  frequency: one-time
+  tributes: []
+expected_status: NEEDS_REVIEW
+expected_reason_codes: []
+notes: Which address is current is for a person to decide; label uses the letterhead (newer).

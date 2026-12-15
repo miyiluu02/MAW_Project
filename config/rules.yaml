@@ -1,0 +1,38 @@
+# Rule-check settings (validate.py). Any rule that fires sends the letter to human review.
+
+amount:
+  tolerance: 0.005                 # figures vs words vs form must agree to the cent
+
+date:
+  # The donation date is the date received (the charity's "Received" stamp, else the processing date).
+  # The date written on the check/letter is flagged if it is after the date received (post-dated)
+  # or more than max_days_old days before it (stale check).
+  max_days_old: 180
+  allow_future_days: 0
+
+address:
+  verify_zip: true                 # offline US ZIP lookup (zipcodes package)
+
+frequency:
+  # Only these words (or a ticked recurring box) make a gift "recurring".
+  recurring_keywords: [monthly, "each month", "every month", recurring, quarterly,
+                       annually, "every year", "each year", yearly, weekly, "per month",
+                       sustaining, "automatic", "charge monthly"]
+
+review:
+  # Flag a field whose legibility is not "clear" or that lists alternative readings.
+  flag_partial_legibility: true
+  flag_alternatives: true
+
+redaction:
+  # A text box is masked if it contains at least this many digits in a row
+  # (account / routing numbers, MICR line).
+  min_digit_run: 7
+  # ...or looks like a card number: 13–19 digits split by spaces or dashes.
+  card_min_digits: 13
+  card_max_digits: 19
+  # Labels on reply forms next to which handwritten card data is written; the
+  # strip just above the label is masked (where the writing line is).
+  card_field_labels: ["card number", "security code", "expir", "cvv"]   # "expir" also matches OCR slips like "Expirotion"
+  card_field_mask_above_px: 55     # at render dpi; just the writing line above the label
+  card_field_extend_right_px: 520

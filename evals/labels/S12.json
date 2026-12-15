@@ -1,0 +1,38 @@
+{
+  "id": "S12",
+  "seed": "S12",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "Tribute with a misspelling ('memery') that must be kept exactly.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Sarah Bennett",
+    "address": {
+      "street": "14 Lake St",
+      "city": "Shrewsbury",
+      "state": "MA",
+      "zip": "01545"
+    },
+    "amount": 30.0,
+    "donation_date": "2026-11-27",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_memory_of",
+        "verbatim": "In loving memery of our dear Grandma Rosé",
+        "source": "handwritten_note"
+      }
+    ]
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "Note is written on the check page, not on a card. The 'e' in 'memery' is written over an 'o', and there is an accent over the e in 'Rosé'; both to be confirmed by a person. Signed 'The Bennett Family'.",
+  "source_photos": [
+    "IMG_2525.jpeg"
+  ]
+}

@@ -1,0 +1,50 @@
+# Seed letter S08 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S08
+layout: printed reply form + check
+writer: C
+split: dev
+purpose: Check figures $100 but words say 'Fifty' -> amount inconsistency.
+parts:
+  reply_form:
+    amount_box: $100 ticked
+    name: Linda Nguyen
+    address: 16 Pine St
+    city: Salem
+    state: MA
+    zip: '01970'
+    payment: Check Enclosed ticked
+    gift_is: In memory of ticked
+    tribute_line: Grandpa Joe
+    notify: leave blank
+  check:
+    payer_block:
+    - LINDA NGUYEN
+    - 16 PINE ST
+    - SALEM, MA 01970
+    check_number: 1290
+    date: 11/30/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '100.00'
+    words: Fifty & 00/100
+    memo: ''
+    signature: Linda Nguyen
+    micr_line: C123456780C 000123456789A 1290
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Linda Nguyen
+  address:
+    street: 16 Pine St
+    city: Salem
+    state: MA
+    zip: '01970'
+  amount: 100.0
+  donation_date: '2026-11-30'
+  frequency: one-time
+  tributes:
+  - type: in_memory_of
+    verbatim: Grandpa Joe
+    source: reply_form
+expected_status: NEEDS_REVIEW
+expected_reason_codes:
+- AMOUNT_INCONSISTENT

@@ -1,0 +1,49 @@
+# Seed letter S02 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S02
+layout: printed reply form + check
+writer: B
+split: test
+purpose: '''In honor of'' (living person) with a filled-in ''Please notify'' contact.'
+parts:
+  reply_form:
+    amount_box: $250 ticked
+    name: David Chen
+    address: 88 Harbor View Rd
+    city: Newport
+    state: RI
+    zip: '02840'
+    payment: Check Enclosed ticked
+    gift_is: In honor of ticked
+    tribute_line: Emily Chen
+    notify: 'Name: Emily Chen / Address: 15 Bellevue Ave / City: Newport  State: RI  ZIP: 02840'
+  check:
+    payer_block:
+    - DAVID CHEN
+    - 88 HARBOR VIEW RD
+    - NEWPORT, RI 02840
+    check_number: 2214
+    date: Nov 20, 2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '250.00'
+    words: Two hundred fifty & 00/100
+    memo: ''
+    signature: David Chen
+    micr_line: C123456780C 000123456789A 2214
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: David Chen
+  address:
+    street: 88 Harbor View Rd
+    city: Newport
+    state: RI
+    zip: '02840'
+  amount: 250.0
+  donation_date: '2026-11-20'
+  frequency: one-time
+  tributes:
+  - type: in_honor_of
+    verbatim: Emily Chen
+    source: reply_form
+expected_status: AUTO_OK
+expected_reason_codes: []

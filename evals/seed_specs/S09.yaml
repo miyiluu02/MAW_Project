@@ -1,0 +1,45 @@
+# Seed letter S09 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S09
+layout: handwritten note + check
+writer: E (write very messily on purpose)
+split: test
+purpose: Very messy handwriting -> uncertain tribute text must be flagged, not guessed.
+parts:
+  note:
+    text: |-
+      In memory of my brother Anthony Russo, with love.
+      Frank
+  check:
+    payer_block:
+    - FRANK RUSSO
+    - 52 SUMMER ST
+    - QUINCY, MA 02169
+    check_number: 640
+    date: 11/12/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '35.00'
+    words: Thirty-five & 00/100
+    memo: In memory Anthony
+    signature: Frank Russo
+    micr_line: C123456780C 000123456789A 640
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Frank Russo
+  address:
+    street: 52 Summer St
+    city: Quincy
+    state: MA
+    zip: '02169'
+  amount: 35.0
+  donation_date: '2026-11-12'
+  frequency: one-time
+  tributes:
+  - type: in_memory_of
+    verbatim: In memory of my brother Anthony Russo, with love.
+    source: handwritten_note
+  - type: in_memory_of
+    verbatim: In memory Anthony
+    source: check_memo
+expected_status: NEEDS_REVIEW
+expected_reason_codes: []

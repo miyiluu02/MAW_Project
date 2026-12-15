@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# runtime artifacts (may contain rendered letter images / extracted fields)
+/work/
+/outbox/
+/data/
+evals/runs/
+# secrets
+.env
+*.local.yaml
+# reproducible from evals/degrade.py (large files); manifest.json is kept
+evals/data/variants/*.png
+evals/data/variants/*.pdf
+# phone photos of the hand-made test letters (originals; the seed PDFs are built from them)
+/sampletests/

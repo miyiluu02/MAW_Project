@@ -1,0 +1,40 @@
+{
+  "id": "S10",
+  "seed": "S10",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "No address anywhere -> missing field; 'in honor of' a living person.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Helen Murphy",
+    "address": {
+      "street": null,
+      "city": null,
+      "state": null,
+      "zip": null
+    },
+    "amount": 25.0,
+    "donation_date": "2026-11-20",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_honor_of",
+        "verbatim": "For the children, in honor of my granddaughter Lily's 10th birthday.",
+        "source": "handwritten_note"
+      }
+    ]
+  },
+  "expected_status": "NEEDS_REVIEW",
+  "expected_reason_codes": [
+    "MISSING"
+  ],
+  "notes": "Check has no printed name or address and the note has none -> address missing. Note dated 'Nov 20' only.",
+  "source_photos": [
+    "IMG_2522.jpeg"
+  ]
+}

@@ -1,0 +1,12 @@
+# Who receives the donation emails. 
+# Only addresses listed here can ever receive an email from the tool.
+
+
+profiles:
+  # For testing: own address.
+  dev: miyiluu02@gmail.com
+
+  # Interview demo recipients.
+  demo:
+    - nreimer@massri.wish.org
+    - rupert@schmidtbergLLC.com

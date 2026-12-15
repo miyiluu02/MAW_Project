@@ -1,0 +1,49 @@
+# Seed letter S01 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S01
+layout: printed reply form + check
+writer: A
+split: dev
+purpose: 'Standard case: one ''in memory of'' on the form, one-time gift, address on form and check.'
+parts:
+  reply_form:
+    amount_box: $100 ticked
+    name: Margaret O'Brien
+    address: 27 Maple Street
+    city: Lexington
+    state: MA
+    zip: '02421'
+    payment: Check Enclosed ticked
+    gift_is: In memory of ticked
+    tribute_line: Thomas O'Brien
+    notify: leave blank
+  check:
+    payer_block:
+    - MARGARET O'BRIEN
+    - 27 MAPLE STREET
+    - LEXINGTON, MA 02421
+    check_number: 1001
+    date: 11/18/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '100.00'
+    words: One hundred & 00/100
+    memo: Wish donation
+    signature: Margaret O'Brien
+    micr_line: C123456780C 000123456789A 1001
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Margaret O'Brien
+  address:
+    street: 27 Maple Street
+    city: Lexington
+    state: MA
+    zip: '02421'
+  amount: 100.0
+  donation_date: '2026-11-18'
+  frequency: one-time
+  tributes:
+  - type: in_memory_of
+    verbatim: Thomas O'Brien
+    source: reply_form
+expected_status: AUTO_OK
+expected_reason_codes: []

@@ -1,0 +1,40 @@
+# Seed letter S05 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S05
+layout: handwritten note + check
+writer: A
+split: test
+purpose: 'No tribute at all: the tribute field must stay empty.'
+parts:
+  note:
+    text: |-
+      Dec 1, 2026
+      Keep up the wonderful work for the children!
+      Robert Kim
+  check:
+    payer_block:
+    - ROBERT KIM
+    - 300 MAIN ST
+    - SPRINGFIELD, MA 01103
+    check_number: 418
+    date: 12/01/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '50.00'
+    words: Fifty & 00/100
+    memo: ''
+    signature: Robert Kim
+    micr_line: C123456780C 000123456789A 418
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Robert Kim
+  address:
+    street: 300 Main St
+    city: Springfield
+    state: MA
+    zip: '01103'
+  amount: 50.0
+  donation_date: '2026-12-01'
+  frequency: one-time
+  tributes: []
+expected_status: AUTO_OK
+expected_reason_codes: []

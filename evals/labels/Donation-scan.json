@@ -1,0 +1,20 @@
+{
+  "id": "Donation-scan",
+  "seed": "Donation-scan",
+  "category": "original",
+  "purpose": "Organization sample 1: printed reply form + check. Tribute ticked on the form; 'Please notify' says N/A; staff handwrote 'IND' just before the printed check number 5988 (not donor data).",
+  "labelled_by": ["claude-draft", "TODO: person 1", "TODO: person 2"],
+  "expected": {
+    "donor_name": "John Doe",
+    "address": {"street": "1 Snow Lane", "city": "Westford", "state": "MA", "zip": "01886"},
+    "amount": 75.00,
+    "donation_date": "2026-10-31",
+    "frequency": "one-time",
+    "tributes": [
+      {"type": "in_memory_of", "verbatim": "Jane Doe", "source": "reply_form"}
+    ]
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "Check memo says 'Donation' (not a tribute). Notification section reads N/A, so no notify contact."
+}

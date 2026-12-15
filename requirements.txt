@@ -1,0 +1,12 @@
+anthropic==2.18.0
+jsonschema==4.26.0
+msal==1.40.0
+numpy==2.5.5
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pymupdf==2.2
+pytest==9.2.0
+PyYAML==6.0.4
+requests==2.34.2
+rapidocr-onnxruntime==1.2.3
+zipcodes==3.0.1

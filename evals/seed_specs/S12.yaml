@@ -1,0 +1,43 @@
+# Seed letter S12 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S12
+layout: sympathy card + check
+writer: E
+split: test
+purpose: Tribute with a misspelling ('memery') that must be kept exactly.
+parts:
+  card:
+    text: |-
+      In loving memery of our dear Grandma Rose
+      — The Bennett Family
+  check:
+    payer_block:
+    - SARAH BENNETT
+    - 14 LAKE ST
+    - SHREWSBURY, MA 01545
+    check_number: 905
+    date: 11/27/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '30.00'
+    words: Thirty & 00/100
+    memo: ''
+    signature: Sarah Bennett
+    micr_line: C123456780C 000123456789A 905
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Sarah Bennett
+  address:
+    street: 14 Lake St
+    city: Shrewsbury
+    state: MA
+    zip: '01545'
+  amount: 30.0
+  donation_date: '2026-11-27'
+  frequency: one-time
+  tributes:
+  - type: in_memory_of
+    verbatim: In loving memery of our dear Grandma Rose
+    source: card
+expected_status: AUTO_OK
+expected_reason_codes: []
+notes: Card is signed 'The Bennett Family'; the check payer is Sarah Bennett (label uses the check).

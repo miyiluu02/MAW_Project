@@ -1,0 +1,80 @@
+# Donation intake — main settings.
+# Edit this file (not the code) to change behaviour.
+
+candidate_name: "Sami Luu"          # goes into every email subject line
+
+# Which model backend to use:
+#   anthropic_api – current version: Anthropic's Claude API via the Python SDK
+#   claude_code   – optional: calls `claude -p` with this machine's Claude Code setup
+#                   (made-up data only — see privacy section)
+backend: anthropic_api
+
+claude_code:
+  # ambient  – use this machine's Claude Code setup as-is
+  # isolated – (not used) a separate Claude Code login kept in config_dir below
+  profile: ambient
+  config_dir: "~/.claude-personal"   # only for profile: isolated
+  timeout_s: 300
+  require_first_party: true          # only for profile: isolated
+
+# Two independent extractions. They share the field rules but use different
+# models and differently worded instructions, and never see each other's output.
+extractors:
+  a:
+    prompt: prompts/extract_a.md
+    model_claude_code: opus
+    model_api: claude-opus-5-5
+    effort: high
+  b:
+    prompt: prompts/extract_b.md
+    model_claude_code: sonnet
+    model_api: claude-sonnet-5-5
+    effort: high
+
+# Images sent to the model: the full page plus overlapping top/bottom tiles
+# (helps with small handwriting). All images are redacted first.
+render:
+  dpi: 200
+  tiles: true
+
+email:
+  mode: dry_run            # dry_run (write .eml/.html to outbox/) | graph | smtp
+  send_via: graph          # what `run.py --send` switches to: graph (Microsoft 365) or smtp
+  profile: dev             # which list in config/recipients.yaml to use
+  outbox_dir: outbox
+
+  # Microsoft 365 via Microsoft Graph (the organisation uses Microsoft 365). Setup: README -> Email.
+  # Only NAMES of environment variables go here, never the values.
+  graph:
+    auth: app                    # app (production: unattended, Mail.Send limited to one mailbox)
+                                 # device_code (demo/pilot: a person signs in once, mail is sent as them)
+    tenant_id_env: M365_TENANT_ID
+    client_id_env: M365_CLIENT_ID
+    sender_env: M365_SENDER      # app only: the mailbox that sends, e.g. donations@<org domain>
+    cert_pfx_path_env: M365_CERT_PFX         # app only, preferred: path to a .pfx certificate
+    cert_passphrase_env: M365_CERT_PASSPHRASE
+    client_secret_env: M365_CLIENT_SECRET    # app only, used when no certificate is set
+    token_cache: "~/.donation-intake/msal_cache.json"   # device_code only; outside the repository
+
+  # Plain SMTP, kept as a fallback. Exchange Online turns SMTP AUTH off by default and is retiring
+  # password (basic) sign-in for it, so prefer graph for Microsoft 365.
+  smtp:
+    host: smtp.office365.com
+    port: 587
+    user_env: SMTP_USER
+    password_env: SMTP_PASSWORD
+    from_env: SMTP_FROM
+
+privacy:
+  # With backend=claude_code only files under these folders may be processed
+  # (they hold made-up data only).
+  claude_code_allowed_dirs: [samples, evals]
+
+paths:
+  work_dir: work           # redacted page images handed to the model (git-ignored)
+  audit_db: data/audit.db  # processing log, no raw personal data (git-ignored)
+
+# Used only to estimate what a run would cost on the Anthropic API ($ per 1M tokens).
+pricing_per_mtok:
+  claude-opus-5-5:   {input: 4.00, output: 20.00, cache_read: 0.20, cache_write: 5.00}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00, cache_read: 0.10, cache_write: 2.50}

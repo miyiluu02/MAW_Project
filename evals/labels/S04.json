@@ -1,0 +1,43 @@
+{
+  "id": "S04",
+  "seed": "S04",
+  "category": "hand-made seed",
+  "split": "dev",
+  "purpose": "Tribute in two places (note + check memo); note date has no year.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Maria Lopez",
+    "address": {
+      "street": "12 Elm St",
+      "city": "Worcester",
+      "state": "MA",
+      "zip": "01609"
+    },
+    "amount": 40.0,
+    "donation_date": "2026-11-15",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_memory_of",
+        "verbatim": "Please accept this gift in memory of my husband, Carlos Lopez.",
+        "source": "handwritten_note"
+      },
+      {
+        "type": "in_memory_of",
+        "verbatim": "IMO Carlos",
+        "source": "check_memo"
+      }
+    ]
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "Memo is written 'IMo Carlos' (the o is small); labelled 'IMO Carlos', capital O to be confirmed by a person. Note dated 'Nov 15th.' without a year; check 11/15/2026.",
+  "source_photos": [
+    "IMG_2513.jpeg"
+  ]
+}

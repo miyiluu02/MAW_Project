@@ -1,0 +1,47 @@
+# Seed letter S04 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S04
+layout: handwritten note + check
+writer: D
+split: dev
+purpose: Tribute in two places (note + check memo); note date has no year.
+parts:
+  note:
+    text: |-
+      Nov 15th
+      Please accept this gift in memory of my husband, Carlos Lopez.
+      Maria Lopez
+      Worcester
+  check:
+    payer_block:
+    - MARIA LOPEZ
+    - 12 ELM ST
+    - WORCESTER, MA 01609
+    check_number: 3307
+    date: 11/15/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '40.00'
+    words: Forty & 00/100
+    memo: IMO Carlos
+    signature: Maria Lopez
+    micr_line: C123456780C 000123456789A 3307
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Maria Lopez
+  address:
+    street: 12 Elm St
+    city: Worcester
+    state: MA
+    zip: '01609'
+  amount: 40.0
+  donation_date: '2026-11-15'
+  frequency: one-time
+  tributes:
+  - type: in_memory_of
+    verbatim: Please accept this gift in memory of my husband, Carlos Lopez.
+    source: handwritten_note
+  - type: in_memory_of
+    verbatim: IMO Carlos
+    source: check_memo
+expected_status: AUTO_OK
+expected_reason_codes: []

@@ -1,0 +1,59 @@
+# Seed letter S06 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S06
+layout: handwritten note + reply form + check
+writer: B
+split: test
+purpose: Tribute in three places, worded differently each time.
+parts:
+  reply_form:
+    amount_box: Other $150.00
+    name: Susan Walsh
+    address: 41 Cedar Rd
+    city: Plymouth
+    state: MA
+    zip: '02360'
+    payment: Check Enclosed ticked
+    gift_is: In memory of ticked
+    tribute_line: George Walsh
+    notify: N/A
+  note:
+    text: |-
+      This gift is in loving memory of my father, George "Buddy" Walsh, who always believed in wishes.
+      — Susan
+  check:
+    payer_block:
+    - SUSAN WALSH
+    - 41 CEDAR RD
+    - PLYMOUTH, MA 02360
+    check_number: 5120
+    date: 11/25/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '150.00'
+    words: One hundred fifty & 00/100
+    memo: In memory of Dad
+    signature: Susan Walsh
+    micr_line: C123456780C 000123456789A 5120
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Susan Walsh
+  address:
+    street: 41 Cedar Rd
+    city: Plymouth
+    state: MA
+    zip: '02360'
+  amount: 150.0
+  donation_date: '2026-11-25'
+  frequency: one-time
+  tributes:
+  - type: in_memory_of
+    verbatim: George Walsh
+    source: reply_form
+  - type: in_memory_of
+    verbatim: This gift is in loving memory of my father, George "Buddy" Walsh, who always believed in wishes.
+    source: handwritten_note
+  - type: in_memory_of
+    verbatim: In memory of Dad
+    source: check_memo
+expected_status: AUTO_OK
+expected_reason_codes: []

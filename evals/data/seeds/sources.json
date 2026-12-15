@@ -1,0 +1,48 @@
+{
+  "note": "Phone photos from sampletests/, one PDF per seed, pages in reading order. Each photo is flattened to grayscale and its light background pushed to white (like a scanner) so the instruction sheet printed on the back does not show through.",
+  "cleanup": "gray / dilate+blur background, then levels 90..215",
+  "sources": {
+    "S01": [
+      "IMG_2508.jpeg",
+      "IMG_2509.jpeg"
+    ],
+    "S02": [
+      "IMG_2510.jpeg",
+      "IMG_2511.jpeg"
+    ],
+    "S03": [
+      "IMG_2512.jpeg"
+    ],
+    "S04": [
+      "IMG_2513.jpeg"
+    ],
+    "S05": [
+      "IMG_2514.jpeg"
+    ],
+    "S06": [
+      "IMG_2515.jpeg",
+      "IMG_2516.jpeg"
+    ],
+    "S07": [
+      "IMG_2517.jpeg",
+      "IMG_2518.jpeg"
+    ],
+    "S08": [
+      "IMG_2519.jpeg",
+      "IMG_2520.jpeg"
+    ],
+    "S09": [
+      "IMG_2521.jpeg"
+    ],
+    "S10": [
+      "IMG_2522.jpeg"
+    ],
+    "S11": [
+      "IMG_2523.jpeg",
+      "IMG_2524.jpeg"
+    ],
+    "S12": [
+      "IMG_2525.jpeg"
+    ]
+  }
+}

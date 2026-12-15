@@ -1,0 +1,35 @@
+# Seed letter S03 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S03
+layout: printed reply form, credit card (no check)
+writer: C
+split: test
+purpose: Recurring gift by card; TEST card number must be blacked out before the model sees the page.
+parts:
+  reply_form:
+    amount_box: Other $40.00
+    name: Patricia Gomez
+    address: 5 Orchard Lane
+    city: Concord
+    state: MA
+    zip: '01742'
+    payment: Visa ticked
+    card_number: 4111 1111 1111 1111 (public TEST number)
+    expiration: 08/28
+    security_code: '123'
+    gift_is: nothing ticked
+    margin_note: Nov 22, 2026 — Please charge monthly. Thank you!
+label:
+  donor_name: Patricia Gomez
+  address:
+    street: 5 Orchard Lane
+    city: Concord
+    state: MA
+    zip: '01742'
+  amount: 40.0
+  donation_date: '2026-11-22'
+  frequency: recurring
+  tributes: []
+expected_status: AUTO_OK
+expected_reason_codes: []
+privacy_check: The card number, expiry and security code must be black in work/<id>/page1_full.png

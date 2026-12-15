@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T19:36:33.868036</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 47.9232 285.12 
+L 440.5248 285.12 
+Q 451.584 285.12 451.584 278.8992 
+L 451.584 141.0048 
+Q 451.584 134.784 440.5248 134.784 
+L 47.9232 134.784 
+Q 36.864 134.784 36.864 141.0048 
+L 36.864 278.8992 
+Q 36.864 285.12 47.9232 285.12 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 36.864 274.752 
+L 41.472 274.752 
+L 41.472 145.152 
+L 36.864 145.152 
+z
+" style="fill: #6a4ce2"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 481.0752 285.12 
+L 873.6768 285.12 
+Q 884.736 285.12 884.736 278.8992 
+L 884.736 141.0048 
+Q 884.736 134.784 873.6768 134.784 
+L 481.0752 134.784 
+Q 470.016 134.784 470.016 141.0048 
+L 470.016 278.8992 
+Q 470.016 285.12 481.0752 285.12 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 470.016 274.752 
+L 474.624 274.752 
+L 474.624 145.152 
+L 470.016 145.152 
+z
+" style="fill: #6a4ce2"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 47.9232 456.192 
+L 440.5248 456.192 
+Q 451.584 456.192 451.584 449.9712 
+L 451.584 312.0768 
+Q 451.584 305.856 440.5248 305.856 
+L 47.9232 305.856 
+Q 36.864 305.856 36.864 312.0768 
+L 36.864 449.9712 
+Q 36.864 456.192 47.9232 456.192 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 36.864 445.824 
+L 41.472 445.824 
+L 41.472 316.224 
+L 36.864 316.224 
+z
+" style="fill: #6a4ce2"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 481.0752 456.192 
+L 873.6768 456.192 
+Q 884.736 456.192 884.736 449.9712 
+L 884.736 312.0768 
+Q 884.736 305.856 873.6768 305.856 
+L 481.0752 305.856 
+Q 470.016 305.856 470.016 312.0768 
+L 470.016 449.9712 
+Q 470.016 456.192 481.0752 456.192 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 470.016 445.824 
+L 474.624 445.824 
+L 474.624 316.224 
+L 470.016 316.224 
+z
+" style="fill: #6a4ce2"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 600; font-size: 22px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="36.864" y="42.206875" transform="rotate(-0 36.864 42.206875)">What a catch looks like</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 13.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="36.864" y="80.697656" transform="rotate(-0 36.864 80.697656)">Real examples from the test set</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.904" y="166.791094" transform="rotate(-0 59.904 166.791094)">S03  -  amount on the reply form</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.904" y="201.310187" transform="rotate(-0 59.904 201.310187)">Written: 40.00</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.904" y="225.076938" transform="rotate(-0 59.904 225.076938)">Reader A: 4000   |   Reader B: 40.00</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(59.904 254.106486)">Readers disagree on amount + A marked it partly legible -&gt;</text>
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(59.904 268.715529)">sent to a person.</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="493.056" y="166.624688" transform="rotate(-0 493.056 166.624688)">S09 v1  -  surname in a tribute</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="493.056" y="201.432062" transform="rotate(-0 493.056 201.432062)">Written: ... my brother Anthony Russo</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="493.056" y="225.076938" transform="rotate(-0 493.056 225.076938)">Reader A: Anthony Rusgo   |   Reader B: Anthony Russo</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(493.056 254.16758)">Tribute not fully legible + readers disagree -&gt; sent to a</text>
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(493.056 267.932092)">person.</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.904" y="337.696687" transform="rotate(-0 59.904 337.696687)">S12 v2  -  donor's own spelling</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.904" y="372.692969" transform="rotate(-0 59.904 372.692969)">Written: In loving memery of our dear Grandma Rosé</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.904" y="395.970187" transform="rotate(-0 59.904 395.970187)">Both readers 'fixed' it to memory (B also: Rose)</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(59.904 425.23958)">Accent differs -&gt; readers disagree -&gt; person. Reader B alone</text>
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(59.904 441.573623)">would have auto-sent it.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="493.056" y="337.696687" transform="rotate(-0 493.056 337.696687)">S12 v1  -  redaction re-check</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="493.056" y="372.642187" transform="rotate(-0 493.056 372.642187)">OCR saw a long number after masking</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 13px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="493.056" y="395.832063" transform="rotate(-0 493.056 395.832063)">(a date read as 'DATE12312020')</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(493.056 425.23958)">Pipeline stops before any model call. Status FAILED -&gt; person.</text>
+   <text style="font-size: 11.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(493.056 440.349053)">Fails safe by design.</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="36.864" y="500.377219" transform="rotate(-0 36.864 500.377219)">All four are 'Error caught': the value was wrong, but the email was marked NEEDS REVIEW and listed the reasons, so a person checked it before entry.</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T19:36:32.500426</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 47.9232 383.616 
+L 223.9488 383.616 
+Q 235.008 383.616 235.008 377.3952 
+L 235.008 130.6368 
+Q 235.008 124.416 223.9488 124.416 
+L 47.9232 124.416 
+Q 36.864 124.416 36.864 130.6368 
+L 36.864 377.3952 
+Q 36.864 383.616 47.9232 383.616 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 264.4992 383.616 
+L 440.5248 383.616 
+Q 451.584 383.616 451.584 377.3952 
+L 451.584 130.6368 
+Q 451.584 124.416 440.5248 124.416 
+L 264.4992 124.416 
+Q 253.44 124.416 253.44 130.6368 
+L 253.44 377.3952 
+Q 253.44 383.616 264.4992 383.616 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 481.0752 383.616 
+L 657.1008 383.616 
+Q 668.16 383.616 668.16 377.3952 
+L 668.16 130.6368 
+Q 668.16 124.416 657.1008 124.416 
+L 481.0752 124.416 
+Q 470.016 124.416 470.016 130.6368 
+L 470.016 377.3952 
+Q 470.016 383.616 481.0752 383.616 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 697.6512 383.616 
+L 873.6768 383.616 
+Q 884.736 383.616 884.736 377.3952 
+L 884.736 130.6368 
+Q 884.736 124.416 873.6768 124.416 
+L 697.6512 124.416 
+Q 686.592 124.416 686.592 130.6368 
+L 686.592 377.3952 
+Q 686.592 383.616 697.6512 383.616 
+z
+" style="fill: #f6f6f6"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 600; font-size: 22px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="36.864" y="42.206875" transform="rotate(-0 36.864 42.206875)">Donation letter intake: test-set results</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 13.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="36.864" y="80.697656" transform="rotate(-0 36.864 80.697656)">Scanned donation letters -&gt; 6 fields -&gt; email to the gift-processing list</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 600; font-size: 54px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="55.296" y="189.649477" transform="rotate(-0 55.296 189.649477)">0</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="55.296" y="252.160687" transform="rotate(-0 55.296 252.160687)">silent errors</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(55.296 283.636289)">32 test letters, unseen during</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(55.296 300.528867)">development. Every wrong</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(55.296 317.421445)">reading went to a person.</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 600; font-size: 54px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="271.872" y="189.649477" transform="rotate(-0 271.872 189.649477)">12/12</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="271.872" y="252.160687" transform="rotate(-0 271.872 252.160687)">wrong readings caught</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(271.872 283.636289)">Flagged NEEDS REVIEW, with</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(271.872 300.592617)">the reasons, before anything</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(271.872 318.763008)">is entered.</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 600; font-size: 54px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="488.448" y="192.945375" transform="rotate(-0 488.448 192.945375)">$0.165</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="488.448" y="252.160687" transform="rotate(-0 488.448 252.160687)">per letter</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(488.448 283.668164)">Claude API list price.</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(488.448 301.621055)">About $83 a month</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(488.448 318.760195)">at 500 letters.</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 600; font-size: 54px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="705.024" y="189.649477" transform="rotate(-0 705.024 189.649477)">93 s</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 600; font-size: 15px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="705.024" y="252.160687" transform="rotate(-0 705.024 252.160687)">per letter, end to end</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(705.024 283.668164)">Both readers run in parallel.</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(705.024 301.93418)">No staff time unless</text>
+   <text style="font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #666666" transform="translate(705.024 317.485195)">flagged.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 10.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="36.864" y="500.377219" transform="rotate(-0 36.864 500.377219)">Run 20261209-172956-test - dual-reader set-up (Reader A: Claude Opus, Reader B: Claude Sonnet). All letters are made-up test data written by hand by 3 people.</text>
+  </g>
+ </g>
+</svg>

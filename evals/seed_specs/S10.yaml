@@ -1,0 +1,41 @@
+# Seed letter S10 — content sheet. Write EXACTLY this (all made up).
+# After scanning, label what is actually on the paper (see evals/make_labels.py).
+id: S10
+layout: handwritten note + blank counter check (no printed name/address)
+writer: D
+split: test
+purpose: No address anywhere -> missing field; 'in honor of' a living person.
+parts:
+  note:
+    text: |-
+      Nov 20
+      For the children, in honor of my granddaughter Lily's 10th birthday.
+      Helen Murphy
+  check:
+    payer_block: []
+    check_number: 101
+    date: 11/20/2026
+    pay_to: Make-A-Wish Massachusetts & Rhode Island
+    figures: '25.00'
+    words: Twenty-five & 00/100
+    memo: ''
+    signature: Helen Murphy
+    micr_line: C123456780C 000123456789A 101
+    mark: SAMPLE - NOT NEGOTIABLE
+label:
+  donor_name: Helen Murphy
+  address:
+    street: null
+    city: null
+    state: null
+    zip: null
+  amount: 25.0
+  donation_date: '2026-11-20'
+  frequency: one-time
+  tributes:
+  - type: in_honor_of
+    verbatim: For the children, in honor of my granddaughter Lily's 10th birthday.
+    source: handwritten_note
+expected_status: NEEDS_REVIEW
+expected_reason_codes:
+- MISSING

@@ -1,0 +1,19 @@
+# Development / test split, BY SEED. A seed's variants always follow the seed.
+# Prompts are tuned on `dev` only; `test` results are looked at only for the final report.
+# Seeds without a scan yet (evals/data/seeds/<id>.pdf) are skipped automatically.
+dev:
+  - Donation-scan       # organization sample 1
+  - Donation-scan-2     # organization sample 2
+  - S01                 # standard reply form
+  - S04                 # tribute in two places
+  - S08                 # amount figures vs words
+  - S11                 # prompt injection + annual gift
+test:
+  - S02
+  - S03
+  - S05
+  - S06
+  - S07
+  - S09
+  - S10
+  - S12

@@ -1,0 +1,32 @@
+{
+  "id": "S05",
+  "seed": "S05",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "No tribute at all: the tribute field must stay empty.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Robert Kim",
+    "address": {
+      "street": "300 Main St",
+      "city": "Springfield",
+      "state": "MA",
+      "zip": "01103"
+    },
+    "amount": 50.0,
+    "donation_date": "2026-12-01",
+    "frequency": "one-time",
+    "tributes": []
+  },
+  "expected_status": "AUTO_OK",
+  "expected_reason_codes": [],
+  "notes": "Amount in words written 'Fifty & 0/100' (one zero). Note 'Keep up the wonderful work for the children!' is not a tribute.",
+  "source_photos": [
+    "IMG_2514.jpeg"
+  ]
+}

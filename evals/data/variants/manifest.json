@@ -1,0 +1,389 @@
+{
+  "Donation-scan__v1.png": {
+    "file": "Donation-scan__v1.png",
+    "seed": "Donation-scan",
+    "ops": [
+      "downscale x0.69",
+      "noise σ=7"
+    ]
+  },
+  "Donation-scan__v2.png": {
+    "file": "Donation-scan__v2.png",
+    "seed": "Donation-scan",
+    "ops": [
+      "noise σ=8",
+      "downscale x0.65"
+    ]
+  },
+  "Donation-scan__v3.png": {
+    "file": "Donation-scan__v3.png",
+    "seed": "Donation-scan",
+    "ops": [
+      "blur k=3",
+      "noise σ=13",
+      "jpeg q=35"
+    ]
+  },
+  "Donation-scan-2__v1.png": {
+    "file": "Donation-scan-2__v1.png",
+    "seed": "Donation-scan-2",
+    "ops": [
+      "blur k=5",
+      "rotate -2.6°"
+    ]
+  },
+  "Donation-scan-2__v2.png": {
+    "file": "Donation-scan-2__v2.png",
+    "seed": "Donation-scan-2",
+    "ops": [
+      "downscale x0.66",
+      "rotate -2.9°"
+    ]
+  },
+  "Donation-scan-2__v3.png": {
+    "file": "Donation-scan-2__v3.png",
+    "seed": "Donation-scan-2",
+    "ops": [
+      "noise σ=11",
+      "faint ink α=0.61"
+    ]
+  },
+  "S03__v1.png": {
+    "file": "S03__v1.png",
+    "seed": "S03",
+    "pages": 1,
+    "ops": [
+      "downscale x0.66",
+      "rotate +3.1°",
+      "perspective 0.031"
+    ]
+  },
+  "S03__v2.png": {
+    "file": "S03__v2.png",
+    "seed": "S03",
+    "pages": 1,
+    "ops": [
+      "rotate +0.1°",
+      "jpeg q=30"
+    ]
+  },
+  "S03__v3.png": {
+    "file": "S03__v3.png",
+    "seed": "S03",
+    "pages": 1,
+    "ops": [
+      "perspective 0.026",
+      "blur k=3",
+      "jpeg q=28"
+    ]
+  },
+  "S04__v1.png": {
+    "file": "S04__v1.png",
+    "seed": "S04",
+    "pages": 1,
+    "ops": [
+      "noise σ=10",
+      "rotate -2.2°"
+    ]
+  },
+  "S04__v2.png": {
+    "file": "S04__v2.png",
+    "seed": "S04",
+    "pages": 1,
+    "ops": [
+      "rotate +0.9°",
+      "downscale x0.65",
+      "jpeg q=34"
+    ]
+  },
+  "S04__v3.png": {
+    "file": "S04__v3.png",
+    "seed": "S04",
+    "pages": 1,
+    "ops": [
+      "blur k=5",
+      "perspective 0.034"
+    ]
+  },
+  "S05__v1.png": {
+    "file": "S05__v1.png",
+    "seed": "S05",
+    "pages": 1,
+    "ops": [
+      "faint ink α=0.72",
+      "noise σ=10",
+      "downscale x0.60"
+    ]
+  },
+  "S05__v2.png": {
+    "file": "S05__v2.png",
+    "seed": "S05",
+    "pages": 1,
+    "ops": [
+      "faint ink α=0.68",
+      "blur k=5",
+      "perspective 0.019"
+    ]
+  },
+  "S05__v3.png": {
+    "file": "S05__v3.png",
+    "seed": "S05",
+    "pages": 1,
+    "ops": [
+      "blur k=5",
+      "noise σ=7"
+    ]
+  },
+  "S09__v1.png": {
+    "file": "S09__v1.png",
+    "seed": "S09",
+    "pages": 1,
+    "ops": [
+      "rotate -2.3°",
+      "downscale x0.69"
+    ]
+  },
+  "S09__v2.png": {
+    "file": "S09__v2.png",
+    "seed": "S09",
+    "pages": 1,
+    "ops": [
+      "perspective 0.030",
+      "jpeg q=30"
+    ]
+  },
+  "S09__v3.png": {
+    "file": "S09__v3.png",
+    "seed": "S09",
+    "pages": 1,
+    "ops": [
+      "noise σ=13",
+      "perspective 0.025",
+      "jpeg q=30"
+    ]
+  },
+  "S10__v1.png": {
+    "file": "S10__v1.png",
+    "seed": "S10",
+    "pages": 1,
+    "ops": [
+      "faint ink α=0.73",
+      "perspective 0.031",
+      "jpeg q=47"
+    ]
+  },
+  "S10__v2.png": {
+    "file": "S10__v2.png",
+    "seed": "S10",
+    "pages": 1,
+    "ops": [
+      "rotate +0.6°",
+      "perspective 0.020",
+      "jpeg q=27"
+    ]
+  },
+  "S10__v3.png": {
+    "file": "S10__v3.png",
+    "seed": "S10",
+    "pages": 1,
+    "ops": [
+      "noise σ=13",
+      "faint ink α=0.75",
+      "jpeg q=31"
+    ]
+  },
+  "S12__v1.png": {
+    "file": "S12__v1.png",
+    "seed": "S12",
+    "pages": 1,
+    "ops": [
+      "faint ink α=0.73",
+      "blur k=5",
+      "jpeg q=36"
+    ]
+  },
+  "S12__v2.png": {
+    "file": "S12__v2.png",
+    "seed": "S12",
+    "pages": 1,
+    "ops": [
+      "rotate -4.7°",
+      "faint ink α=0.61"
+    ]
+  },
+  "S12__v3.png": {
+    "file": "S12__v3.png",
+    "seed": "S12",
+    "pages": 1,
+    "ops": [
+      "downscale x0.61",
+      "noise σ=7"
+    ]
+  },
+  "S01__v1.pdf": {
+    "file": "S01__v1.pdf",
+    "seed": "S01",
+    "pages": 2,
+    "ops": [
+      "downscale x0.69",
+      "jpeg q=49"
+    ]
+  },
+  "S01__v2.pdf": {
+    "file": "S01__v2.pdf",
+    "seed": "S01",
+    "pages": 2,
+    "ops": [
+      "noise σ=8",
+      "perspective 0.025"
+    ]
+  },
+  "S01__v3.pdf": {
+    "file": "S01__v3.pdf",
+    "seed": "S01",
+    "pages": 2,
+    "ops": [
+      "faint ink α=0.56",
+      "jpeg q=42"
+    ]
+  },
+  "S02__v1.pdf": {
+    "file": "S02__v1.pdf",
+    "seed": "S02",
+    "pages": 2,
+    "ops": [
+      "rotate -4.5°",
+      "faint ink α=0.58"
+    ]
+  },
+  "S02__v2.pdf": {
+    "file": "S02__v2.pdf",
+    "seed": "S02",
+    "pages": 2,
+    "ops": [
+      "faint ink α=0.65",
+      "jpeg q=45"
+    ]
+  },
+  "S02__v3.pdf": {
+    "file": "S02__v3.pdf",
+    "seed": "S02",
+    "pages": 2,
+    "ops": [
+      "rotate -3.5°",
+      "jpeg q=27"
+    ]
+  },
+  "S06__v1.pdf": {
+    "file": "S06__v1.pdf",
+    "seed": "S06",
+    "pages": 2,
+    "ops": [
+      "blur k=3",
+      "rotate +4.8°"
+    ]
+  },
+  "S06__v2.pdf": {
+    "file": "S06__v2.pdf",
+    "seed": "S06",
+    "pages": 2,
+    "ops": [
+      "faint ink α=0.57",
+      "rotate -4.9°"
+    ]
+  },
+  "S06__v3.pdf": {
+    "file": "S06__v3.pdf",
+    "seed": "S06",
+    "pages": 2,
+    "ops": [
+      "faint ink α=0.69",
+      "blur k=5",
+      "jpeg q=45"
+    ]
+  },
+  "S07__v1.pdf": {
+    "file": "S07__v1.pdf",
+    "seed": "S07",
+    "pages": 2,
+    "ops": [
+      "perspective 0.016",
+      "noise σ=12"
+    ]
+  },
+  "S07__v2.pdf": {
+    "file": "S07__v2.pdf",
+    "seed": "S07",
+    "pages": 2,
+    "ops": [
+      "rotate +1.4°",
+      "downscale x0.67"
+    ]
+  },
+  "S07__v3.pdf": {
+    "file": "S07__v3.pdf",
+    "seed": "S07",
+    "pages": 2,
+    "ops": [
+      "faint ink α=0.56",
+      "rotate +1.2°"
+    ]
+  },
+  "S08__v1.pdf": {
+    "file": "S08__v1.pdf",
+    "seed": "S08",
+    "pages": 2,
+    "ops": [
+      "noise σ=12",
+      "downscale x0.61",
+      "rotate -4.9°"
+    ]
+  },
+  "S08__v2.pdf": {
+    "file": "S08__v2.pdf",
+    "seed": "S08",
+    "pages": 2,
+    "ops": [
+      "downscale x0.63",
+      "jpeg q=49"
+    ]
+  },
+  "S08__v3.pdf": {
+    "file": "S08__v3.pdf",
+    "seed": "S08",
+    "pages": 2,
+    "ops": [
+      "blur k=3",
+      "downscale x0.71",
+      "jpeg q=35"
+    ]
+  },
+  "S11__v1.pdf": {
+    "file": "S11__v1.pdf",
+    "seed": "S11",
+    "pages": 2,
+    "ops": [
+      "faint ink α=0.67",
+      "perspective 0.016"
+    ]
+  },
+  "S11__v2.pdf": {
+    "file": "S11__v2.pdf",
+    "seed": "S11",
+    "pages": 2,
+    "ops": [
+      "downscale x0.74",
+      "jpeg q=38"
+    ]
+  },
+  "S11__v3.pdf": {
+    "file": "S11__v3.pdf",
+    "seed": "S11",
+    "pages": 2,
+    "ops": [
+      "downscale x0.66",
+      "faint ink α=0.68",
+      "rotate +3.2°"
+    ]
+  }
+}

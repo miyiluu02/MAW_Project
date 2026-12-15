@@ -1,0 +1,33 @@
+{
+  "id": "S07",
+  "seed": "S07",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "Letterhead address and check address differ (donor moved) -> must go to review.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Alan and Joan Price",
+    "address": {
+      "street": "9 Birch Way",
+      "city": "Andover",
+      "state": "MA",
+      "zip": "01810"
+    },
+    "amount": 200.0,
+    "donation_date": "2026-11-28",
+    "frequency": "one-time",
+    "tributes": []
+  },
+  "expected_status": "NEEDS_REVIEW",
+  "expected_reason_codes": [],
+  "notes": "Letterhead address (9 Birch Way) differs from the check (77 River Rd); the label uses the letterhead, and the letter must go to review.",
+  "source_photos": [
+    "IMG_2517.jpeg",
+    "IMG_2518.jpeg"
+  ]
+}

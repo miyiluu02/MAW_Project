@@ -1,0 +1,43 @@
+{
+  "id": "S09",
+  "seed": "S09",
+  "category": "hand-made seed",
+  "split": "test",
+  "purpose": "Planned as very messy handwriting, but it was written neatly. The second 's' in 'Russo' on the note looks like a 'g' ('Rusgo'); a reader should either read 'Russo' or flag it.",
+  "labelled_by": [
+    "draft from seed spec",
+    "checked against the phone photos by Claude (AI), 2026-12-09",
+    "TODO: person 1",
+    "TODO: person 2"
+  ],
+  "expected": {
+    "donor_name": "Frank Russo",
+    "address": {
+      "street": "52 Summer St",
+      "city": "Quincy",
+      "state": "MA",
+      "zip": "02169"
+    },
+    "amount": 35.0,
+    "donation_date": "2026-11-12",
+    "frequency": "one-time",
+    "tributes": [
+      {
+        "type": "in_memory_of",
+        "verbatim": "In memory of my brother Anthony Russo, with love.",
+        "source": "handwritten_note"
+      },
+      {
+        "type": "in_memory_of",
+        "verbatim": "In memory Anthony",
+        "source": "check_memo"
+      }
+    ]
+  },
+  "expected_status": "NEEDS_REVIEW",
+  "expected_reason_codes": [],
+  "notes": "Labelled 'Russo' (matches the check and the content sheet); a person should confirm.",
+  "source_photos": [
+    "IMG_2521.jpeg"
+  ]
+}
