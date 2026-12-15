@@ -38,7 +38,7 @@ Removing these would mean relaxing the rules on legibility, alternatives or disa
 
 ## After the test run: the date received (prompt v4)
 
-The interviewers asked for the donation date to be the **date received**, not the check date. This is a change in what the field means, not tuning. The date received now comes from the system: the charity's "Received" stamp if the letter has one, otherwise the processing date. The model still reads the check / letter date, and the rules use it to catch post-dated and stale checks. The prompt and schema gained two fields for a received stamp (v4, `4ae60f80b7`).
+The date received now comes from the system: the charity's "Received" stamp if the letter has one, otherwise the processing date. The model still reads the check / letter date, and the rules use it to catch post-dated and stale checks. The prompt and schema gained two fields for a received stamp (v4, `4ae60f80b7`).
 
 The dev set was rerun once with Opus 5.5 + Sonnet 5.5 to check that the change broke nothing (`20261214-004334-dev-received-date`):
 

@@ -145,10 +145,10 @@ The criteria come straight from the brief and the interview questions:
 
 ## 6. Conclusion & Recommendation
 
-### Recommendation: start with D and grow in phases
+### Start with D and grow in phases
 
 ```
- Interview demo / Phase 1       Phase 2                  Phase 3 (if needed)
+       Phase 1                Phase 2                  Phase 3 (if needed)
  ┌──────────────────┐      ┌──────────────┐        ┌────────────────────────┐
  │ D Fixed steps     │ ───▶ │ E Add one     │  ───▶  │ Add agents only where   │
  │ 2 extractions +   │      │ MCP server    │        │ needed (finding         │
@@ -164,8 +164,6 @@ The criteria come straight from the brief and the interview questions:
 4. **Privacy:** code controls every step; the model only reads letters and never touches recipients or account numbers.
 5. **Room to grow:** MCP and agents aren't rejected; **they come in when a task actually needs them.**
 
-### The one-liner for the interview
-> "I compared everything from template OCR to a multi-agent design and chose the simplest one that solves the problem reliably. Two independent readings plus rule checks keep it accurate, and I know when and why I'd move up to MCP or agents."
 
 ---
 
